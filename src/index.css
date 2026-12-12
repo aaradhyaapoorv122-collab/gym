@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --obsidian: #090b10;
+    --graphite: #252a32;
+    --silver: #bfc5cc;
+    --orange: #ff6a22;
+  }
+
+  html {
+    background-color: #090b10;
+    color: #bfc5cc;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #090b10;
+    color: #bfc5cc;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #ff6a22;
+    color: #090b10;
+  }
+}
+
+/* Editorial metallic display typography helpers */
+.font-display-vault {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.text-metallic {
+  background: linear-gradient(180deg, #ffffff 0%, #bfc5cc 60%, #7d8590 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.vault-grid-overlay {
+  background-image:
+    linear-gradient(to right, rgba(191, 197, 204, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(191, 197, 204, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.vault-glass {
+  background: linear-gradient(145deg, rgba(17, 21, 29, 0.84) 0%, rgba(9, 11, 16, 0.92) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(191, 197, 204, 0.12);
+}
+
+.vault-glass-hover {
+  transition: border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.vault-glass-hover:hover {
+  border-color: rgba(255, 106, 34, 0.48);
+  box-shadow: 0 24px 60px -24px rgba(255, 106, 34, 0.28);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #090b10;
+}
+::-webkit-scrollbar-thumb {
+  background: #252a32;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6a22;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
